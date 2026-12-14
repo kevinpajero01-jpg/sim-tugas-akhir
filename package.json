@@ -1,0 +1,30 @@
+{
+  "name": "ta-bimbingan",
+  "version": "1.0.0",
+  "description": "Sistem Manajemen Tugas Akhir dan Bimbingan Mahasiswa - Prodi Teknologi Informasi, Universitas Nias",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/flow.test.js",
+    "reset": "node scripts/reset.js",
+    "seed:clean": "SEED_DEMO=false node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/plus-jakarta-sans": "^5.3.1",
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^12.11.1",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.3.0",
+    "helmet": "^8.3.0",
+    "multer": "^2.5.0"
+  },
+  "devDependencies": {
+    "lucide-static": "^1.88.0"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}

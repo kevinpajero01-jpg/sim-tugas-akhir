@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TA Bimbingan — Sistem Manajemen Tugas Akhir dan Bimbingan Mahasiswa</title>
+  <meta name="description" content="Kelola tugas akhir mulai dari pengajuan judul, bimbingan, revisi, hingga seminar dalam satu sistem terintegrasi. Program Studi Teknologi Informasi, Fakultas Sains dan Teknologi, Universitas Nias.">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/theme-init.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="in">
+      <a class="site-brand" href="#beranda" aria-label="TA Bimbingan Universitas Nias">
+        <img src="/img/logo.svg" alt="">
+        <span><span class="t1">TA Bimbingan</span><span class="t2">Universitas Nias</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Menu utama">
+        <a href="#beranda" class="active">Beranda</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#fitur">Fitur</a>
+        <a href="#panduan">Panduan</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+      <a class="btn primary" href="/login" id="loginBtn"><span id="loginIcon"></span> Login</a>
+    </div>
+  </header>
+
+  <main id="beranda">
+    <section class="hero">
+      <div class="in">
+        <div>
+          <span class="eyebrow">Selamat Datang di</span>
+          <h1>Sistem Manajemen <em>Tugas Akhir</em> dan Bimbingan Mahasiswa</h1>
+          <p class="lead">Kelola tugas akhir Anda dengan lebih mudah, mulai dari pengajuan judul, bimbingan, hingga pengumpulan akhir, dalam satu sistem terintegrasi.</p>
+          <a class="btn primary lg" href="/login"><span id="startIcon"></span> Mulai Sekarang</a>
+        </div>
+        <img class="art" src="/img/hero.svg" alt="Dua mahasiswa berdiskusi di depan laptop dengan daftar periksa tugas akhir">
+      </div>
+    </section>
+
+    <section class="section" id="fitur">
+      <div class="section-title"><h2>Fitur Utama</h2></div>
+      <div class="features" id="features"></div>
+    </section>
+
+    <div class="banner-wrap">
+      <div class="banner">
+        <div class="tro" id="troIcon"></div>
+        <div>
+          <h3>Wujudkan Tugas Akhir Terbaik Bersama Kami!</h3>
+          <p>Sistem ini hadir untuk mendukung proses tugas akhir Anda secara lebih efektif dan transparan.</p>
+        </div>
+      </div>
+    </div>
+
+    <section class="section" id="tentang">
+      <div class="section-title"><h2>Tentang Sistem</h2></div>
+      <p class="prose">TA Bimbingan dikembangkan untuk Program Studi Teknologi Informasi, Fakultas Sains dan Teknologi, Universitas Nias. Sistem ini menggantikan pencatatan bimbingan yang tercecer dan revisi lewat chat dengan alur yang jelas dan dapat dipantau oleh mahasiswa, dosen, dan kaprodi. Akun pengguna dibuat oleh admin; tidak ada pendaftaran mandiri.</p>
+      <h3 style="text-align:center;margin:8px 0 16px">Pimpinan Universitas dan Fakultas Sains dan Teknologi</h3>
+      <div class="leaders" id="leaders"></div>
+      <details class="more">
+        <summary><span>Lihat struktur lengkap Universitas Nias</span><span id="chev"></span></summary>
+        <div class="table-wrap" style="margin-bottom:16px"><table class="tbl"><thead><tr><th>No</th><th>Jabatan</th><th>Nama Lengkap</th></tr></thead><tbody id="struktur"></tbody></table></div>
+      </details>
+    </section>
+
+    <section class="section" id="panduan">
+      <div class="section-title"><h2>Alur Tugas Akhir</h2></div>
+      <div class="flow" style="margin-top:22px">
+        <div class="s"><h4>Pengajuan judul</h4><p>Mahasiswa mengajukan judul; sistem mengecek kemiripan dengan judul lain.</p></div>
+        <div class="s"><h4>Persetujuan judul</h4><p>Dosen PA merekomendasikan, lalu Kaprodi menyetujui.</p></div>
+        <div class="s"><h4>Penetapan pembimbing</h4><p>Kaprodi menetapkan pembimbing sesuai kuota dosen.</p></div>
+        <div class="s"><h4>Penjadwalan bimbingan</h4><p>Pilih jam kosong dosen tanpa bentrok jadwal.</p></div>
+        <div class="s"><h4>Pengiriman dokumen</h4><p>Unggah proposal, bab, atau naskah lengkap (PDF/DOC/DOCX).</p></div>
+        <div class="s"><h4>Catatan dan revisi</h4><p>Dosen memberi catatan per bagian dengan tenggat; riwayat versi tersimpan.</p></div>
+        <div class="s"><h4>Persetujuan seminar</h4><p>Setelah syarat bimbingan dan dokumen terpenuhi, seminar diajukan.</p></div>
+        <div class="s"><h4>Selesai</h4><p>Kaprodi menyatakan tugas akhir selesai.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="kontak">
+      <div class="section-title"><h2>Kontak</h2></div>
+      <div class="contact">
+        <div class="c"><span id="cBuilding"></span><div><div class="bold">Program Studi Teknologi Informasi</div><div class="small">Fakultas Sains dan Teknologi, Universitas Nias</div></div></div>
+        <div class="c"><span id="cKey"></span><div><div class="bold">Belum punya akun?</div><div class="small">Akun dibuat oleh admin. Hubungi admin prodi untuk mendapatkan username dan password.</div></div></div>
+        <div class="c"><span id="cShield"></span><div><div class="bold">Lupa password?</div><div class="small">Minta admin mengatur ulang password Anda. Jangan bagikan password ke siapa pun.</div></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="in">
+      <div>© 2026 TA Bimbingan. Universitas Nias</div>
+      <div class="r"><span>Kelompok 2 - RPL</span><span>Teknologi Informasi</span></div>
+    </div>
+  </footer>
+  <script type="module" src="/js/landing.js"></script>
+</body>
+</html>

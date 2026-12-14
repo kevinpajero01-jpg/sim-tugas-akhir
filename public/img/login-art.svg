@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Topi wisuda dan buku">
+  <ellipse cx="160" cy="176" rx="130" ry="14" fill="#fff" opacity=".12"/>
+  <g>
+    <rect x="52" y="146" width="150" height="22" rx="4" fill="#fff"/><rect x="52" y="146" width="150" height="7" rx="3" fill="#DCD2F8"/>
+    <rect x="62" y="126" width="140" height="21" rx="4" fill="#2B1766"/><rect x="62" y="126" width="140" height="6" rx="3" fill="#4B2FA0"/>
+    <rect x="72" y="108" width="130" height="19" rx="4" fill="#fff"/><rect x="72" y="108" width="130" height="6" rx="3" fill="#DCD2F8"/>
+  </g>
+  <g>
+    <path d="M170 18 96 52l74 34 74-34z" fill="#2B1766"/>
+    <path d="M128 70v30c0 11 20 21 42 21s42-10 42-21V70l-42 19z" fill="#4B2FA0"/>
+    <path d="M222 60v44" stroke="#2B1766" stroke-width="5" stroke-linecap="round"/><circle cx="222" cy="110" r="6" fill="#2B1766"/>
+  </g>
+</svg>

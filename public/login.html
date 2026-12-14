@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login — TA Bimbingan</title>
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/theme-init.js"></script>
+</head>
+<body>
+  <main class="login-page">
+    <div class="login-card">
+      <aside class="login-side">
+        <img class="lg" src="/img/logo.svg" alt="">
+        <h2>TA Bimbingan<br>Universitas Nias</h2>
+        <p>Sistem Manajemen Tugas Akhir dan Bimbingan Mahasiswa</p>
+        <hr>
+        <p>Mari wujudkan tugas akhir dengan lebih mudah!</p>
+        <img class="art" src="/img/login-art.svg" alt="">
+      </aside>
+
+      <section class="login-form">
+        <h1>Login</h1>
+        <p class="sub">Masuk untuk melanjutkan</p>
+
+        <form id="form" novalidate>
+          <div class="role-now" id="roleNow"></div>
+          <div id="err" class="form-error" role="alert" hidden></div>
+
+          <div class="field">
+            <label for="username" class="sr-only">Username</label>
+            <div class="input-icon"><span id="icUser"></span><input class="input" id="username" name="username" autocomplete="username" placeholder="Username" maxlength="40" required></div>
+            <div class="hint" id="userHint"></div>
+          </div>
+          <div class="field">
+            <label for="password" class="sr-only">Password</label>
+            <div class="input-icon"><span id="icLock"></span><input class="input has-eye" id="password" name="password" type="password" autocomplete="current-password" placeholder="Password" maxlength="100" required>
+              <button class="eye" type="button" id="eye" aria-label="Tampilkan password"></button></div>
+          </div>
+          <button class="btn primary block lg" id="submit" type="submit">Masuk</button>
+        </form>
+
+        <div class="or">pilih peran</div>
+        <div class="role-btns" role="group" aria-label="Masuk sebagai">
+          <button type="button" class="role-btn" data-role="mahasiswa"></button>
+          <button type="button" class="role-btn" data-role="dosen"></button>
+          <button type="button" class="role-btn" data-role="kaprodi"></button>
+        </div>
+        <p class="login-foot">Akun dibuat oleh admin. <a href="#" id="adminLink">Login sebagai Admin</a> · <a href="/">Kembali ke beranda</a></p>
+      </section>
+    </div>
+  </main>
+  <script type="module" src="/js/login.js"></script>
+</body>
+</html>
